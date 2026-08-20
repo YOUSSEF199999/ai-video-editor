@@ -13,14 +13,32 @@
 
 AI Video Editor is a video editing and short-form content generation platform built around a simple premise: **editing is a reasoning problem before it is a rendering problem.**
 
-Instead of mechanically slicing a video into arbitrary segments, the system uses AI to understand what a video actually contains, identify which parts have short-form potential, construct strong openings, and assemble a complete short — captions, B-roll, zoom, and cuts included. The result isn't a black box. Every AI-generated short opens directly inside an interactive editor, where a human can review, adjust, and finalize the result.
-
-```
-Upload → AI Understands → AI Selects Moments → AI Builds Hooks
-       → AI Assembles the Short → Interactive Editing → Final Export
-```
+...
 
 The platform combines **AI automation** with **manual creative control** — it does not force the user to choose one or the other.
+
+---
+
+## Commercial Product
+
+AI Video Editor is being developed as a **commercial SaaS product**, not merely as a technical experiment or portfolio prototype.
+
+The platform is designed to become a complete AI-powered video editing service where creators, businesses, marketers, and content teams can upload long-form video and transform it into high-quality short-form content through an automated AI workflow, while retaining full control through the interactive editor.
+
+The product is being engineered with a commercial-product mindset across:
+
+- AI-powered content analysis and editing
+- Automated short-form generation
+- Interactive video editing
+- Scalable media processing
+- Desktop and mobile experiences
+- User-facing project workflows
+- Future subscription and usage-based capabilities
+- Continuous AI and editing improvements
+
+> **The repository serves as a technical showcase of the engineering and product architecture behind the commercial platform.**
+
+The project is intentionally presented with a distinction between **implemented capabilities, active development, and future product direction** to maintain technical accuracy and transparency.
 
 ---
 
